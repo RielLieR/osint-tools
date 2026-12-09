@@ -1117,13 +1117,13 @@ Created and maintained by **Riel0303ru**.
 GitHub:
 
 ```text
-https://github.com/Riel0303ru
+https://github.com/RielLieR
 ```
 
 Repository:
 
 ```text
-https://github.com/Riel0303ru/osint-tools
+https://github.com/RielLieR/osint-tools
 ```
 
 ---
